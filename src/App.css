@@ -1,0 +1,47 @@
+.dad{
+    width: 100%;
+}
+body{
+    padding: 0px;
+    margin: 0px;
+}
+
+.container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 40px; 
+
+  background-color: aliceblue;
+}
+.cont1{
+    width:50%;
+}
+.cont2{
+    width: 50%;
+}
+.cont1 img {
+ width: 100%;
+  height: auto;
+
+}
+
+
+ h2,p{
+  text-align: center;
+  color: black;
+}
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center; 
+  justify-content: center;
+  text-align: center;
+ color: black;
+}
+button{
+  width: 200px;
+  height: 50px;
+  background-color: #008D5A;
+}
